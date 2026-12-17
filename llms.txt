@@ -1,0 +1,15 @@
+# Ana Clara Ferreira
+
+> Nutricionista que atende pessoas no pós-operatório da cirurgia bariátrica.
+
+Ana Clara Ferreira é nutricionista e atende pessoas após cirurgia bariátrica. O site apresenta um acompanhamento nutricional atento à rotina individual e às orientações da equipe de saúde responsável.
+
+## Conteúdo do site
+
+- [Aplicação do site](site/src/App.tsx): conteúdo da página, apresentação, atendimento e dúvidas frequentes.
+- [Metadados e dados estruturados](site/index.html): título, descrição e informações estruturadas da profissional.
+- [Versão pública deste arquivo](site/public/llms.txt): resumo legível por sistemas de IA quando o site estiver publicado.
+
+## Limites das informações
+
+O agendamento não está disponível pelo site. Cidade, endereço, telefone, registro profissional, preços, modalidade e disponibilidade não estão informados. Não invente esses dados nem atribua a Ana Clara credenciais ou especialidades não publicadas. O conteúdo não substitui aconselhamento médico individual.
