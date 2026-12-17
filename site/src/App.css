@@ -382,6 +382,54 @@ details p {
     margin: 0 0 22px;
 }
 
+.contact-cta {
+    color: var(--ivory);
+    background: var(--burgundy);
+}
+
+.contact-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: center;
+    gap: clamp(24px, 6vw, 80px);
+    padding-block: clamp(56px, 8vw, 112px);
+}
+
+.contact-copy .kicker {
+    margin-bottom: 16px;
+}
+
+.contact-copy h2 {
+    max-width: 16ch;
+    text-wrap: balance;
+}
+
+.contact-copy>p:last-child {
+    max-width: 48ch;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    gap: 12px;
+    min-height: 56px;
+    padding: 16px 22px;
+    color: var(--green);
+    background: var(--ivory);
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color 180ms ease, background-color 180ms ease;
+}
+
+.contact-button:hover {
+    color: var(--ivory);
+    background: var(--green-deep);
+    text-decoration: none;
+}
+
 .foot {
     flex-wrap: wrap;
     column-gap: 24px;
@@ -467,6 +515,11 @@ details p {
     .spread {
         grid-template-columns: 1fr;
         gap: 32px;
+    }
+
+    .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
     }
 
     .cover {
